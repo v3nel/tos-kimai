@@ -1,0 +1,181 @@
+[zh-cn]
+name = "Kimai"
+auth = "Venel"
+descript = "Kimai 是面向自由职业者和团队的专业工时记录应用：工时表、项目、客户、发票和报表。需要配套的 MariaDB 数据库容器。 开源软件，采用 MIT 许可证。 支持： https://github.com/kimai/kimai/issues"
+release_note = "1. 首次提供 Kimai 2.74.0 的 TOS 7 软件包，镜像已用 SHA-256 固定。</br>2. 网页界面：http://<NAS-IP>:18100"
+important = "首次启动后，请用 Compose 文件中给出的控制台命令（kimai:user:create ... ROLE_SUPER_ADMIN）创建管理员。软件包中不保存任何密码。 网页界面：http://<NAS-IP>:18100 需要 DockerEngine。以非 root 用户（UID 1000）运行。 Copyright (c) Kimai contributors."
+
+[zh-hk]
+name = "Kimai"
+auth = "Venel"
+descript = "Kimai 是為自由工作者和團隊而設的專業工時記錄應用程式：工時表、項目、客戶、發票和報表。需要配套的 MariaDB 資料庫容器。 開源軟件，採用 MIT 授權條款。 支援： https://github.com/kimai/kimai/issues"
+release_note = "1. 首次提供 Kimai 2.74.0 的 TOS 7 軟件包，映像已以 SHA-256 固定。</br>2. 網頁介面：http://<NAS-IP>:18100"
+important = "首次啟動後，請用 Compose 檔案中列出的主控台指令（kimai:user:create ... ROLE_SUPER_ADMIN）建立管理員。軟件包中不儲存任何密碼。 網頁介面：http://<NAS-IP>:18100 需要 DockerEngine。以非 root 使用者（UID 1000）執行。 Copyright (c) Kimai contributors."
+
+[en-us]
+name = "Kimai"
+auth = "Venel"
+descript = "Kimai is a professional time-tracking application for freelancers and teams: timesheets, projects, customers, invoices and reports. It runs with a companion MariaDB database container. Open source software, MIT license. Support: https://github.com/kimai/kimai/issues"
+release_note = "1. First TOS 7 package of Kimai 2.74.0, image pinned by SHA-256.</br>2. Web interface: http://<NAS-IP>:18100"
+important = "After the first start, create the administrator with the console command shown in the Compose file (kimai:user:create ... ROLE_SUPER_ADMIN). No password is stored in the package. Web interface: http://<NAS-IP>:18100 Requires DockerEngine. Runs as non-root user 1000. Copyright (c) Kimai contributors."
+
+[ko-kr]
+name = "Kimai"
+auth = "Venel"
+descript = "Kimai는 프리랜서와 팀을 위한 전문 시간 추적 애플리케이션으로, 근무 기록표, 프로젝트, 고객, 청구서, 보고서를 제공합니다. MariaDB 데이터베이스 컨테이너와 함께 실행됩니다. 오픈 소스 소프트웨어, MIT 라이선스. 지원: https://github.com/kimai/kimai/issues"
+release_note = "1. Kimai 2.74.0의 첫 TOS 7 패키지이며 이미지는 SHA-256으로 고정되어 있습니다.</br>2. 웹 인터페이스: http://<NAS-IP>:18100"
+important = "첫 시작 후 Compose 파일에 표시된 콘솔 명령(kimai:user:create ... ROLE_SUPER_ADMIN)으로 관리자를 만드세요. 패키지에는 비밀번호가 저장되지 않습니다. 웹 인터페이스: http://<NAS-IP>:18100 DockerEngine이 필요합니다. root가 아닌 사용자(UID 1000)로 실행됩니다. Copyright (c) Kimai contributors."
+
+[ja-jp]
+name = "Kimai"
+auth = "Venel"
+descript = "Kimai は、フリーランスやチーム向けの本格的なタイムトラッキングアプリです。タイムシート、プロジェクト、顧客、請求書、レポートを扱えます。MariaDB データベースのコンテナーと組み合わせて動作します。 オープンソースソフトウェア、MIT ライセンス。 サポート： https://github.com/kimai/kimai/issues"
+release_note = "1. Kimai 2.74.0 の最初の TOS 7 パッケージです。イメージは SHA-256 で固定されています。</br>2. Web インターフェース：http://<NAS-IP>:18100"
+important = "初回起動後、Compose ファイルに記載のコンソールコマンド（kimai:user:create ... ROLE_SUPER_ADMIN）で管理者を作成してください。パッケージにパスワードは含まれません。 Web インターフェース：http://<NAS-IP>:18100 DockerEngine が必要です。非 root ユーザー（UID 1000）で実行されます。 Copyright (c) Kimai contributors."
+
+[de-de]
+name = "Kimai"
+auth = "Venel"
+descript = "Kimai ist eine professionelle Zeiterfassung für Freiberufler und Teams: Zeiterfassung, Projekte, Kunden, Rechnungen und Berichte. Dazu läuft ein MariaDB-Datenbankcontainer. Open-Source-Software, Lizenz MIT. Support: https://github.com/kimai/kimai/issues"
+release_note = "1. Erstes TOS-7-Paket für Kimai 2.74.0, Image per SHA-256 fixiert.</br>2. Weboberfläche: http://<NAS-IP>:18100"
+important = "Legen Sie nach dem ersten Start den Administrator mit dem im Compose genannten Konsolenbefehl an (kimai:user:create ... ROLE_SUPER_ADMIN). Im Paket ist kein Passwort gespeichert. Weboberfläche: http://<NAS-IP>:18100 Benötigt DockerEngine. Läuft als Nicht-root-Benutzer 1000. Copyright (c) Kimai contributors."
+
+[fr-fr]
+name = "Kimai"
+auth = "Venel"
+descript = "Kimai est une application professionnelle de suivi du temps pour indépendants et équipes : feuilles de temps, projets, clients, factures et rapports. Elle fonctionne avec un conteneur de base de données MariaDB. Logiciel libre, licence MIT. Assistance : https://github.com/kimai/kimai/issues"
+release_note = "1. Premier paquet TOS 7 de Kimai 2.74.0, image épinglée par SHA-256.</br>2. Interface web : http://<NAS-IP>:18100"
+important = "Après le premier démarrage, créez l'administrateur avec la commande console indiquée dans le Compose (kimai:user:create ... ROLE_SUPER_ADMIN). Aucun mot de passe n'est stocké dans le paquet. Interface web : http://<NAS-IP>:18100 Nécessite DockerEngine. Fonctionne avec l'utilisateur non root 1000. Copyright (c) Kimai contributors."
+
+[it-it]
+name = "Kimai"
+auth = "Venel"
+descript = "Kimai è un'applicazione professionale di tracciamento del tempo per freelance e team: fogli ore, progetti, clienti, fatture e report. Funziona con un container di database MariaDB. Software open source, licenza MIT. Supporto: https://github.com/kimai/kimai/issues"
+release_note = "1. Primo pacchetto TOS 7 di Kimai 2.74.0, immagine fissata con SHA-256.</br>2. Interfaccia web: http://<NAS-IP>:18100"
+important = "Dopo il primo avvio crea l'amministratore con il comando da console indicato nel Compose (kimai:user:create ... ROLE_SUPER_ADMIN). Nel pacchetto non è salvata alcuna password. Interfaccia web: http://<NAS-IP>:18100 Richiede DockerEngine. Viene eseguito come utente non root 1000. Copyright (c) Kimai contributors."
+
+[es-es]
+name = "Kimai"
+auth = "Venel"
+descript = "Kimai es una aplicación profesional de control del tiempo para autónomos y equipos: hojas de horas, proyectos, clientes, facturas e informes. Funciona con un contenedor de base de datos MariaDB. Software de código abierto, licencia MIT. Soporte: https://github.com/kimai/kimai/issues"
+release_note = "1. Primer paquete TOS 7 de Kimai 2.74.0, imagen fijada con SHA-256.</br>2. Interfaz web: http://<NAS-IP>:18100"
+important = "Tras el primer inicio, crea el administrador con el comando de consola indicado en el Compose (kimai:user:create ... ROLE_SUPER_ADMIN). El paquete no guarda ninguna contraseña. Interfaz web: http://<NAS-IP>:18100 Requiere DockerEngine. Se ejecuta como usuario no root 1000. Copyright (c) Kimai contributors."
+
+[hu-hu]
+name = "Kimai"
+auth = "Venel"
+descript = "A Kimai professzionális időnyilvántartó alkalmazás szabadúszóknak és csapatoknak: munkaidő-nyilvántartás, projektek, ügyfelek, számlák és jelentések. Egy MariaDB adatbázis-konténerrel együtt fut. Nyílt forráskódú szoftver, MIT licenc. Támogatás: https://github.com/kimai/kimai/issues"
+release_note = "1. A(z) Kimai 2.74.0 első TOS 7 csomagja, a kép SHA-256 azonosítóval rögzítve.</br>2. Webes felület: http://<NAS-IP>:18100"
+important = "Az első indítás után hozza létre a rendszergazdát a Compose-ban megadott konzolparanccsal (kimai:user:create ... ROLE_SUPER_ADMIN). A csomag nem tárol jelszót. Webes felület: http://<NAS-IP>:18100 DockerEngine szükséges. Nem root felhasználóként (1000) fut. Copyright (c) Kimai contributors."
+
+[pl-pl]
+name = "Kimai"
+auth = "Venel"
+descript = "Kimai to profesjonalna aplikacja do rejestrowania czasu pracy dla freelancerów i zespołów: ewidencja czasu, projekty, klienci, faktury i raporty. Działa z kontenerem bazy danych MariaDB. Oprogramowanie open source, licencja MIT. Wsparcie: https://github.com/kimai/kimai/issues"
+release_note = "1. Pierwszy pakiet TOS 7 dla Kimai 2.74.0, obraz przypięty przez SHA-256.</br>2. Interfejs WWW: http://<NAS-IP>:18100"
+important = "Po pierwszym uruchomieniu utwórz administratora poleceniem konsoli podanym w Compose (kimai:user:create ... ROLE_SUPER_ADMIN). Pakiet nie przechowuje żadnego hasła. Interfejs WWW: http://<NAS-IP>:18100 Wymaga DockerEngine. Działa jako użytkownik inny niż root (1000). Copyright (c) Kimai contributors."
+
+[tr-tr]
+name = "Kimai"
+auth = "Venel"
+descript = "Kimai, serbest çalışanlar ve ekipler için profesyonel bir zaman takip uygulamasıdır: zaman çizelgeleri, projeler, müşteriler, faturalar ve raporlar. Bir MariaDB veritabanı kapsayıcısıyla birlikte çalışır. Açık kaynak yazılım, MIT lisansı. Destek: https://github.com/kimai/kimai/issues"
+release_note = "1. Kimai 2.74.0 için ilk TOS 7 paketi; imaj SHA-256 ile sabitlenmiştir.</br>2. Web arayüzü: http://<NAS-IP>:18100"
+important = "İlk başlatmadan sonra yöneticiyi Compose'da gösterilen konsol komutuyla oluşturun (kimai:user:create ... ROLE_SUPER_ADMIN). Pakette hiçbir parola saklanmaz. Web arayüzü: http://<NAS-IP>:18100 DockerEngine gerekir. Root olmayan kullanıcıyla (1000) çalışır. Copyright (c) Kimai contributors."
+
+[ru-ru]
+name = "Kimai"
+auth = "Venel"
+descript = "Kimai — профессиональное приложение для учёта рабочего времени фрилансеров и команд: табели, проекты, клиенты, счета и отчёты. Работает вместе с контейнером базы данных MariaDB. Программное обеспечение с открытым исходным кодом, лицензия MIT. Поддержка: https://github.com/kimai/kimai/issues"
+release_note = "1. Первый пакет TOS 7 для Kimai 2.74.0, образ закреплён по SHA-256.</br>2. Веб-интерфейс: http://<NAS-IP>:18100"
+important = "После первого запуска создайте администратора консольной командой из Compose (kimai:user:create ... ROLE_SUPER_ADMIN). В пакете не хранится ни одного пароля. Веб-интерфейс: http://<NAS-IP>:18100 Требуется DockerEngine. Работает от пользователя без прав root (1000). Copyright (c) Kimai contributors."
+
+[pt-pt]
+name = "Kimai"
+auth = "Venel"
+descript = "O Kimai é uma aplicação profissional de registo de tempo para freelancers e equipas: folhas de horas, projetos, clientes, faturas e relatórios. Funciona com um contentor de base de dados MariaDB. Software de código aberto, licença MIT. Suporte: https://github.com/kimai/kimai/issues"
+release_note = "1. Primeiro pacote TOS 7 de Kimai 2.74.0, imagem fixada por SHA-256.</br>2. Interface web: http://<NAS-IP>:18100"
+important = "Após o primeiro arranque, crie o administrador com o comando de consola indicado no Compose (kimai:user:create ... ROLE_SUPER_ADMIN). O pacote não guarda nenhuma palavra-passe. Interface web: http://<NAS-IP>:18100 Requer DockerEngine. Executa-se como utilizador não root (1000). Copyright (c) Kimai contributors."
+
+[cs-cz]
+name = "Kimai"
+auth = "Venel"
+descript = "Kimai is a professional time-tracking application for freelancers and teams: timesheets, projects, customers, invoices and reports. It runs with a companion MariaDB database container. Open source software, licence MIT. Podpora: https://github.com/kimai/kimai/issues"
+release_note = "1. První balíček TOS 7 pro Kimai 2.74.0, image je připnut pomocí SHA-256.</br>2. Webové rozhraní: http://<NAS-IP>:18100"
+important = "After the first start, create the administrator with the console command shown in the Compose file (kimai:user:create ... ROLE_SUPER_ADMIN). No password is stored in the package. Webové rozhraní: http://<NAS-IP>:18100 Vyžaduje DockerEngine. Běží pod uživatelem bez práv root (1000). Copyright (c) Kimai contributors."
+
+[da-dk]
+name = "Kimai"
+auth = "Venel"
+descript = "Kimai is a professional time-tracking application for freelancers and teams: timesheets, projects, customers, invoices and reports. It runs with a companion MariaDB database container. Open source-software, licens MIT. Support: https://github.com/kimai/kimai/issues"
+release_note = "1. Første TOS 7-pakke til Kimai 2.74.0, image fastlåst med SHA-256.</br>2. Webgrænseflade: http://<NAS-IP>:18100"
+important = "After the first start, create the administrator with the console command shown in the Compose file (kimai:user:create ... ROLE_SUPER_ADMIN). No password is stored in the package. Webgrænseflade: http://<NAS-IP>:18100 Kræver DockerEngine. Kører som bruger uden root (1000). Copyright (c) Kimai contributors."
+
+[nl-nl]
+name = "Kimai"
+auth = "Venel"
+descript = "Kimai is a professional time-tracking application for freelancers and teams: timesheets, projects, customers, invoices and reports. It runs with a companion MariaDB database container. Opensourcesoftware, licentie MIT. Ondersteuning: https://github.com/kimai/kimai/issues"
+release_note = "1. Eerste TOS 7-pakket van Kimai 2.74.0, image vastgezet met SHA-256.</br>2. Webinterface: http://<NAS-IP>:18100"
+important = "After the first start, create the administrator with the console command shown in the Compose file (kimai:user:create ... ROLE_SUPER_ADMIN). No password is stored in the package. Webinterface: http://<NAS-IP>:18100 Vereist DockerEngine. Draait als gebruiker zonder root (1000). Copyright (c) Kimai contributors."
+
+[nb-no]
+name = "Kimai"
+auth = "Venel"
+descript = "Kimai is a professional time-tracking application for freelancers and teams: timesheets, projects, customers, invoices and reports. It runs with a companion MariaDB database container. Åpen kildekode, lisens MIT. Støtte: https://github.com/kimai/kimai/issues"
+release_note = "1. Første TOS 7-pakke for Kimai 2.74.0, imaget er festet med SHA-256.</br>2. Nettgrensesnitt: http://<NAS-IP>:18100"
+important = "After the first start, create the administrator with the console command shown in the Compose file (kimai:user:create ... ROLE_SUPER_ADMIN). No password is stored in the package. Nettgrensesnitt: http://<NAS-IP>:18100 Krever DockerEngine. Kjører som bruker uten root (1000). Copyright (c) Kimai contributors."
+
+[sv-se]
+name = "Kimai"
+auth = "Venel"
+descript = "Kimai is a professional time-tracking application for freelancers and teams: timesheets, projects, customers, invoices and reports. It runs with a companion MariaDB database container. Programvara med öppen källkod, licens MIT. Support: https://github.com/kimai/kimai/issues"
+release_note = "1. Första TOS 7-paketet för Kimai 2.74.0, avbilden är fastlåst med SHA-256.</br>2. Webbgränssnitt: http://<NAS-IP>:18100"
+important = "After the first start, create the administrator with the console command shown in the Compose file (kimai:user:create ... ROLE_SUPER_ADMIN). No password is stored in the package. Webbgränssnitt: http://<NAS-IP>:18100 Kräver DockerEngine. Körs som icke-root-användare (1000). Copyright (c) Kimai contributors."
+
+[el-gr]
+name = "Kimai"
+auth = "Venel"
+descript = "Kimai is a professional time-tracking application for freelancers and teams: timesheets, projects, customers, invoices and reports. It runs with a companion MariaDB database container. Λογισμικό ανοικτού κώδικα, άδεια MIT. Υποστήριξη: https://github.com/kimai/kimai/issues"
+release_note = "1. Πρώτο πακέτο TOS 7 για το Kimai 2.74.0, η εικόνα είναι καρφωμένη με SHA-256.</br>2. Διεπαφή ιστού: http://<NAS-IP>:18100"
+important = "After the first start, create the administrator with the console command shown in the Compose file (kimai:user:create ... ROLE_SUPER_ADMIN). No password is stored in the package. Διεπαφή ιστού: http://<NAS-IP>:18100 Απαιτεί DockerEngine. Εκτελείται ως χρήστης χωρίς root (1000). Copyright (c) Kimai contributors."
+
+[ro-ro]
+name = "Kimai"
+auth = "Venel"
+descript = "Kimai is a professional time-tracking application for freelancers and teams: timesheets, projects, customers, invoices and reports. It runs with a companion MariaDB database container. Software open source, licență MIT. Asistență: https://github.com/kimai/kimai/issues"
+release_note = "1. Primul pachet TOS 7 pentru Kimai 2.74.0, imaginea este fixată prin SHA-256.</br>2. Interfață web: http://<NAS-IP>:18100"
+important = "After the first start, create the administrator with the console command shown in the Compose file (kimai:user:create ... ROLE_SUPER_ADMIN). No password is stored in the package. Interfață web: http://<NAS-IP>:18100 Necesită DockerEngine. Rulează ca utilizator non-root (1000). Copyright (c) Kimai contributors."
+
+[th-th]
+name = "Kimai"
+auth = "Venel"
+descript = "Kimai is a professional time-tracking application for freelancers and teams: timesheets, projects, customers, invoices and reports. It runs with a companion MariaDB database container. ซอฟต์แวร์โอเพนซอร์ส ใบอนุญาต MIT การสนับสนุน: https://github.com/kimai/kimai/issues"
+release_note = "1. แพ็กเกจ TOS 7 รุ่นแรกของ Kimai 2.74.0 อิมเมจถูกตรึงด้วย SHA-256</br>2. เว็บอินเทอร์เฟซ: http://<NAS-IP>:18100"
+important = "After the first start, create the administrator with the console command shown in the Compose file (kimai:user:create ... ROLE_SUPER_ADMIN). No password is stored in the package. เว็บอินเทอร์เฟซ: http://<NAS-IP>:18100 ต้องใช้ DockerEngine ทำงานด้วยผู้ใช้ที่ไม่ใช่ root (UID 1000) Copyright (c) Kimai contributors."
+
+[vi-vn]
+name = "Kimai"
+auth = "Venel"
+descript = "Kimai is a professional time-tracking application for freelancers and teams: timesheets, projects, customers, invoices and reports. It runs with a companion MariaDB database container. Phần mềm mã nguồn mở, giấy phép MIT. Hỗ trợ: https://github.com/kimai/kimai/issues"
+release_note = "1. Gói TOS 7 đầu tiên của Kimai 2.74.0, image được cố định bằng SHA-256.</br>2. Giao diện web: http://<NAS-IP>:18100"
+important = "After the first start, create the administrator with the console command shown in the Compose file (kimai:user:create ... ROLE_SUPER_ADMIN). No password is stored in the package. Giao diện web: http://<NAS-IP>:18100 Yêu cầu DockerEngine. Chạy bằng người dùng không phải root (1000). Copyright (c) Kimai contributors."
+
+[id-id]
+name = "Kimai"
+auth = "Venel"
+descript = "Kimai is a professional time-tracking application for freelancers and teams: timesheets, projects, customers, invoices and reports. It runs with a companion MariaDB database container. Perangkat lunak sumber terbuka, lisensi MIT. Dukungan: https://github.com/kimai/kimai/issues"
+release_note = "1. Paket TOS 7 pertama untuk Kimai 2.74.0, image dikunci dengan SHA-256.</br>2. Antarmuka web: http://<NAS-IP>:18100"
+important = "After the first start, create the administrator with the console command shown in the Compose file (kimai:user:create ... ROLE_SUPER_ADMIN). No password is stored in the package. Antarmuka web: http://<NAS-IP>:18100 Memerlukan DockerEngine. Berjalan sebagai pengguna non-root (1000). Copyright (c) Kimai contributors."
+
+[ar-sa]
+name = "Kimai"
+auth = "Venel"
+descript = "Kimai is a professional time-tracking application for freelancers and teams: timesheets, projects, customers, invoices and reports. It runs with a companion MariaDB database container. برنامج مفتوح المصدر بترخيص MIT. الدعم: https://github.com/kimai/kimai/issues"
+release_note = "1. أول حزمة TOS 7 لـ Kimai 2.74.0، والصورة مثبّتة بـ SHA-256.</br>2. واجهة الويب: http://<NAS-IP>:18100"
+important = "After the first start, create the administrator with the console command shown in the Compose file (kimai:user:create ... ROLE_SUPER_ADMIN). No password is stored in the package. واجهة الويب: http://<NAS-IP>:18100 يتطلب DockerEngine. يعمل بمستخدم غير root (1000). Copyright (c) Kimai contributors."
+
+[he-il]
+name = "Kimai"
+auth = "Venel"
+descript = "Kimai is a professional time-tracking application for freelancers and teams: timesheets, projects, customers, invoices and reports. It runs with a companion MariaDB database container. תוכנה בקוד פתוח, רישיון MIT. תמיכה: https://github.com/kimai/kimai/issues"
+release_note = "1. חבילת TOS 7 ראשונה של Kimai 2.74.0, התמונה מקובעת באמצעות SHA-256.</br>2. ממשק אינטרנט: http://<NAS-IP>:18100"
+important = "After the first start, create the administrator with the console command shown in the Compose file (kimai:user:create ... ROLE_SUPER_ADMIN). No password is stored in the package. ממשק אינטרנט: http://<NAS-IP>:18100 דורש DockerEngine. פועל כמשתמש שאינו root (1000). Copyright (c) Kimai contributors."

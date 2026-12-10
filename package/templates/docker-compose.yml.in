@@ -1,0 +1,86 @@
+# Kimai for TOS 7. Time tracking, with a MariaDB database container.
+# AFTER THE FIRST START create the administrator (no password is stored in this file).
+# In a terminal on the NAS (or Container Manager > kimai > Terminal), run:
+#   docker exec -it kimai /opt/kimai/bin/console kimai:user:create admin you@example.com ROLE_SUPER_ADMIN
+# It asks for the password. Then open http://<NAS-IP>:18100.
+# The database has no root password and is NOT published on any port: only the
+# kimai container can reach it, on the private Compose network.
+# TRUSTED_HOSTS accepts any Host header; set it to your address, for example
+# ^192\.168\.1\.10$$ (double the dollar sign in this file) to restrict it.
+# Timezone is not set. Chapter 9: the container reads the NAS host timezone.
+# Guide chapter 9: no comments inside the volumes or ports sequences.
+
+version: "3.8"
+
+services:
+  kimai-db:
+    image: @DB_IMAGE_REF@
+    container_name: kimai-db
+    restart: unless-stopped
+    user: "1000:1000"
+    volumes:
+      - ./db:/var/lib/mysql
+    environment:
+      - MARIADB_ALLOW_EMPTY_ROOT_PASSWORD=1
+      - MARIADB_DATABASE=kimai
+    cap_drop:
+      - ALL
+    security_opt:
+      - no-new-privileges:true
+    logging:
+      driver: json-file
+      options:
+        max-size: "10m"
+        max-file: "3"
+    deploy:
+      resources:
+        limits:
+          cpus: "1.0"
+          memory: 512M
+    healthcheck:
+      test: ["CMD", "healthcheck.sh", "--connect", "--innodb_initialized"]
+      interval: 15s
+      timeout: 5s
+      retries: 10
+      start_period: 30s
+
+  kimai:
+    image: @IMAGE_REF@
+    container_name: kimai
+    restart: unless-stopped
+    user: "1000:1000"
+    depends_on:
+      kimai-db:
+        condition: service_healthy
+    ports:
+      - "18100:8001"
+    volumes:
+      - ./var:/opt/kimai/var
+    environment:
+      - DATABASE_URL=mysql://root:@kimai-db/kimai?charset=utf8mb4&serverVersion=11.8.10-MariaDB
+      - TRUSTED_HOSTS=^.*$$
+    cap_drop:
+      - ALL
+    security_opt:
+      - no-new-privileges:true
+    logging:
+      driver: json-file
+      options:
+        max-size: "10m"
+        max-file: "3"
+    deploy:
+      resources:
+        limits:
+          cpus: "1.0"
+          memory: 512M
+    healthcheck:
+      test: ["CMD", "curl", "-fsS", "-o", "/dev/null", "http://127.0.0.1:8001/en/login"]
+      interval: 30s
+      timeout: 10s
+      retries: 3
+      start_period: 90s
+
+x-app-meta:
+  web:
+    port: 18100
+    protocol: http

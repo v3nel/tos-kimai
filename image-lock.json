@@ -1,0 +1,46 @@
+{
+  "app_id": "kimai",
+  "repository": "kimai/kimai2",
+  "tag": "2.74.0",
+  "version": "2.74.0",
+  "revision": "",
+  "license": "MIT",
+  "copyright": "Copyright Kimai contributors",
+  "support_url": "https://github.com/kimai/kimai/issues",
+  "user": "1000:1000",
+  "ui": true,
+  "healthcheck": true,
+  "host_ports": [
+    18100
+  ],
+  "container_port": 8001,
+  "index_digest": "sha256:66538f228da652fb14ae5ec4046af76472200acc10c4c1825cf5cba4a3607a2b",
+  "resolved_on": "2026-12-10",
+  "registry": "https://registry-1.docker.io/v2/kimai/kimai2/manifests/2.74.0",
+  "notes": "Two Docker Hub images, each pinned by per-architecture manifest digest: kimai/kimai2:2.74.0 (the apache variant, the same image as tag apache) and the official mariadb:11.8.10 (extra_images). Both run as 1000:1000; the Kimai entrypoint tries to chown /opt/kimai/var and prints harmless 'Operation not permitted' lines (verified). Kimai's entrypoint cannot parse a DATABASE_URL without a ':' after the user, so the URL is mysql://root:@kimai-db/kimai (empty password); MariaDB publishes no port. The administrator is created by a console command instead of ADMINMAIL/ADMINPASS so that no password sits in the Compose. TRUSTED_HOSTS is ^.*$ because Symfony rejects every host that is not listed and the NAS address is unknown (verified: the default listing returns HTTP 400).",
+  "platforms": {
+    "x86_64": {
+      "oci_architecture": "amd64",
+      "manifest_digest": "sha256:747a264834a26b0a5fecbb94211088a6cb7abf1888e8140f0e5144c851f668ff"
+    },
+    "aarch64": {
+      "oci_architecture": "arm64",
+      "manifest_digest": "sha256:03042fc46d4eaa9e5f194f08fcb3aa3fe6df35b3cd53816f6f7f46566ce64391"
+    }
+  },
+  "extra_images": [
+    {
+      "token": "@DB_IMAGE_REF@",
+      "repository": "mariadb",
+      "tag": "11.8.10",
+      "platforms": {
+        "x86_64": {
+          "manifest_digest": "sha256:18a884978dccdcf201eafc7a38d0ca86fec6d37000abf68da951337e1abb4529"
+        },
+        "aarch64": {
+          "manifest_digest": "sha256:84449b541683ad2a9a5c79000aa7b83cc72b075fd8216f6aef18b8622430ef3d"
+        }
+      }
+    }
+  ]
+}

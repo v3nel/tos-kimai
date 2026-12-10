@@ -1,0 +1,17 @@
+This repository packages Kimai for TerraMaster TOS 7. The packaging itself —
+Compose templates, language file, icon, build scripts and README — is
+Copyright (c) 2026 Venel and is distributed under the MIT License in the file
+LICENSE.
+
+Kimai, the application this package installs, is Copyright Kimai contributors
+and is distributed under the MIT license:
+https://github.com/kimai/kimai/blob/main/LICENSE
+
+The package also uses the MariaDB server image (GPL-2.0, https://mariadb.org)
+as the database container. This repository vendors neither program. Each TOS package pulls
+kimai/kimai2:2.74.0 from Docker Hub by a per-architecture SHA-256 digest
+recorded in image-lock.json.
+
+The icon in package/common/kimai.svg is an original mark drawn for this TOS
+listing. It is not the upstream Kimai logo. It is covered by the MIT
+License of this repository.
